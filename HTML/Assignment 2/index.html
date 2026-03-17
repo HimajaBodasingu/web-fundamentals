@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" align="center">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Alice</td>
+                <td>30</td>
+                <td>New York</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>25</td>
+                <td>Los Angeles</td>
+            </tr>
+            <tr>
+                <td>Charlie</td>
+                <td>35</td>
+                <td>Chicago</td>
+            </tr>
+        </tbody>
+    </table>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Javascript</li>
+        <li>React</li>
+        <li>NextJS</li>
+    </ul>
+    <p>Below are the list of steps to prepare Coffee</p>
+    <ol type="I" start="20" reversed>
+        <li>Boil water</li>
+        <li>Add coffee powder to the boiling water</li>
+        <li>Let it steep for 3-5 minutes</li>
+        <li>Strain the coffee into a cup</li>
+        <li>Add sugar and milk as per taste</li>
+    </ol>
+<form action="/submit" method="post" !novalidate autocomplete="on">
+<label for="name">Username:</label>
+<input type="text" id="name" name="name" value="name" minlength="3" maxlength="50" title="Username should be at least 3 characters and maximum length of 50 and contain only letters.">
+<label for="number">Phone Number:</label>
+<input type="number" readonly id="number" name="number" min="1000000000" max="9999999999" title="Phone number must be 10 digits.">
+<label for="email">Email:</label>
+<input type="email" id="email" required name="email" placeholder="Please enter a valid email address.">
+<label for="gender">Gender:</label>
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+<input type="radio" id="others" name="gender" value="others">
+<label for="others">Others</label>
+<select name="age" id="age">
+    <option name="age" value="" selected disabled >Select your age from the following range</option>
+    <option name="age" value="18-25">18-25</option>
+    <option name="age" value="26-35">26-35</option>
+    <option name="age" value="36-50">36-50</option>
+</select>
+<input type="checkbox" id="subscribe" name="subscribe" value="yes">
+<label for="subscribe">Subscribe to newsletter</label>
+<input type="submit" value="Submit">
+</form>
+</body>
+
+</html>

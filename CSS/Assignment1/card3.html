@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color: rgb(198, 196, 196);">
+    <div class="card" id="card-3">
+        <img src="company.png" alt="company" height="50px" width="50px">
+        <h1>Your company</h1>
+        <p>Tell us about your company. You will be able to invite your teammates in the next step.</p>
+        <div class="dropdown">
+        <label for="name">Company name</label>
+        <br>
+        <input type="text" class="name" minlength="6">
+        <br>
+        <label for="Industry">Industry (optional)</label>
+        <br>
+        <select name="Industry" id="industry">
+            <option value=" " selected disabled>Select your Industry type</option>
+            <option name="industry" value="Creative Agency">Creative Agency</option>
+        </select>
+        <br>
+        <label for="role">Your role(optional)</label>
+        <br>
+        <select name="role" id="role">
+            <option value=" " selected disabled>Select your role</option>
+            <option name="role" value="Owner/Founder/CEO">Owner/Founder/CEO</option>
+        </select>
+        <br>
+        <label for="size">Company size(optional)</label>
+        <br>
+        <select name="size" id="size">
+            <option value=" " selected disabled>Select the size</option>
+            <option name="size" value="2-10">2-10</option>
+        </select>
+        <br>
+    
+        <button class="btn">Continue</button>
+        </div>
+    </div>
+</body>
+</html>
